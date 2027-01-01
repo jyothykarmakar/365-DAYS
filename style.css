@@ -1,0 +1,18 @@
+:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#eef4f1;--card:#fff;--ink:#17332e;--soft:#587069;--line:#cadbd4;--leaf:#17795e;--part:#a9dcc6;--gold:#e5a100;--on:#fff;--onpart:#0d3327}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f1d1a;--card:#172925;--ink:#e6f2ed;--soft:#9bb5ad;--line:#2c453e;--leaf:#4cc39c;--part:#2b6551;--gold:#ffc23d;--on:#06241b;--onpart:#e6f2ed}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f1d1a;--card:#172925;--ink:#e6f2ed;--soft:#9bb5ad;--line:#2c453e;--leaf:#4cc39c;--part:#2b6551;--gold:#ffc23d;--on:#06241b;--onpart:#e6f2ed}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.45 'Baloo Chettan 2',system-ui,sans-serif}
+main{max-width:520px;margin:auto;padding:16px}h1{font-size:2rem;margin:0}h2{font-size:1.25rem;margin:0}p{margin:4px 0;color:var(--soft)}
+button,input{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+button{cursor:pointer}:focus-visible{outline:3px solid var(--gold)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:14px 0 8px}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;text-align:center}
+.grid span{color:var(--soft);font-size:.85rem}.grid button{padding:0;aspect-ratio:1}
+.grid .some{background:var(--part);color:var(--onpart)}.grid .all{background:var(--leaf);color:var(--on)}
+.grid .today{border:2px solid var(--gold)}.grid .sel{outline:3px solid var(--ink)}
+ul{list-style:none;padding:0;margin:0}li{display:flex;gap:10px;align-items:center;background:var(--card);border-bottom:1px solid var(--line);padding:10px 12px}
+li label{display:flex;gap:10px;flex:1;align-items:center;min-width:0;overflow-wrap:anywhere}
+input[type=checkbox]{width:22px;height:22px;flex:none;accent-color:var(--leaf)}
+li small{display:block;color:var(--soft)}li input[type=text]{width:100%;margin-top:4px}
+.add{display:flex;gap:8px;margin-top:10px}.add input{flex:1;min-width:0}.add button{background:var(--leaf);color:var(--on);font-size:1.3rem;padding:2px 18px}
